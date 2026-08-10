@@ -1,19 +1,19 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tamnd/ccrawl-cli/releases/download/v0.8.0/ccrawl_0.8.0_windows_amd64.zip",
+            "url": "https://github.com/tamnd/ccrawl-cli/releases/download/v0.9.0/ccrawl_0.9.0_windows_amd64.zip",
             "bin": [
                 "ccrawl.exe"
             ],
-            "hash": "71b25b593151dd1123275aa1996f83f6b0457c255d10cb40c613cbccc0e9b0ef"
+            "hash": "a99f37e4eb829c9c8cfeb3b6fb95c15fbfc79314630fb12cc88d26772ffde7c6"
         },
         "arm64": {
-            "url": "https://github.com/tamnd/ccrawl-cli/releases/download/v0.8.0/ccrawl_0.8.0_windows_arm64.zip",
+            "url": "https://github.com/tamnd/ccrawl-cli/releases/download/v0.9.0/ccrawl_0.9.0_windows_arm64.zip",
             "bin": [
                 "ccrawl.exe"
             ],
-            "hash": "bc7a12c521c97b4728e16d83400bd7fe657ac74c5b1585183c9020b8b01b1d05"
+            "hash": "16d008a8ed485dca2ccc7c88f287c1013c21d90b80ce9c0c737b2e0b2349feed"
         }
     },
     "homepage": "https://github.com/tamnd/ccrawl-cli",
