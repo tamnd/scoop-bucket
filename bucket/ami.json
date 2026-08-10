@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tamnd/ami/releases/download/v0.3.0/ami_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/tamnd/ami/releases/download/v0.3.1/ami_0.3.1_windows_amd64.zip",
             "bin": [
                 "ami.exe"
             ],
-            "hash": "3092d38c4aa6cc8d828945e83911bc4d2065af3ff231f52b4365ea45b7ac74ca"
+            "hash": "3412c2ccbf7099feb5f66a238d9e82f5350bd06e9ad6a8236b333faa834d1549"
         },
         "arm64": {
-            "url": "https://github.com/tamnd/ami/releases/download/v0.3.0/ami_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/tamnd/ami/releases/download/v0.3.1/ami_0.3.1_windows_arm64.zip",
             "bin": [
                 "ami.exe"
             ],
-            "hash": "4a6f8ab0640466a2c91373ad899672652f7429c2b9dab4a2e0676e125d6c040b"
+            "hash": "8a87106cdbe46fe54b24e7f13aad01fad6c2cf91793ee18d98ccb38b60d4f695"
         }
     },
     "homepage": "https://github.com/tamnd/ami",
