@@ -41,3 +41,28 @@ jobs:
             done
           done
           exit $fail
+
+  # Install zan from its manifest and build a first project with it.
+  zan:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Scoop
+        shell: pwsh
+        run: |
+          irm get.scoop.sh -OutFile install.ps1
+          ./install.ps1 -RunAsAdmin
+          "$HOME\scoop\shims" >> $env:GITHUB_PATH
+
+      - name: Install zan and build a project
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          scoop install "$env:GITHUB_WORKSPACE\bucket\zan.json"
+          zan --version
+          zan new hello
+          cd hello
+          lake build
+          lake exe hello

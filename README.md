@@ -11,6 +11,7 @@ use the `.deb`/`.rpm`/`.apk` packages or `go install` from each tool's README.
 
 ```powershell
 scoop bucket add tamnd https://github.com/tamnd/scoop-bucket
+scoop install zan
 scoop install yomi
 scoop install kage
 scoop install tori
@@ -24,6 +25,7 @@ GitHub release automatically.
 
 | Manifest | What it does |
 | --- | --- |
+| [zan](https://github.com/tamnd/zan) | Install Lean 4, and create and build Lean projects |
 | [yomi](https://github.com/tamnd/yomi) | Read any web page, or a whole website, into clean Markdown |
 | [kage](https://github.com/tamnd/kage) | Clone any website for offline viewing, with the JavaScript stripped out |
 | [tori](https://github.com/tamnd/tori) | Build offline, browsable archives of X (Twitter) content |
@@ -31,7 +33,7 @@ GitHub release automatically.
 ## How it stays current
 
 Each tool's release pipeline (GoReleaser) writes its manifest here on every
-tagged release. Every manifest is validated as well-formed JSON with the
+tagged release. The zan manifest is updated by hand after each release. Every manifest is validated as well-formed JSON with the
 required keys in CI on each change.
 
 ## License
