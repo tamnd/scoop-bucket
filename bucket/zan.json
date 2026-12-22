@@ -1,18 +1,18 @@
 {
-    "version": "0.0.3",
+    "version": "0.0.4",
     "description": "Install Lean 4, manage its versions and get Mathlib ready to use",
     "homepage": "https://zan.tamnd.com",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tamnd/zan/releases/download/v0.0.3/zan-x86_64-pc-windows-msvc.zip",
-            "hash": "b6aafdd8cdf6e7ba32291af8b781e1cb8a6553c48e622ba35b24eea21b2d5a1d",
+            "url": "https://github.com/tamnd/zan/releases/download/v0.0.4/zan-x86_64-pc-windows-msvc.zip",
+            "hash": "e9da25b689d7d8072626684e481075479bbd3964e3b72c7de1096f5919af2ce2",
             "extract_dir": "zan-x86_64-pc-windows-msvc",
             "bin": ["zan.exe", "lean.exe", "lake.exe", "leanc.exe", "leanmake.exe", "leanchecker.exe"]
         },
         "arm64": {
-            "url": "https://github.com/tamnd/zan/releases/download/v0.0.3/zan-x86_64-pc-windows-msvc.zip",
-            "hash": "b6aafdd8cdf6e7ba32291af8b781e1cb8a6553c48e622ba35b24eea21b2d5a1d",
+            "url": "https://github.com/tamnd/zan/releases/download/v0.0.4/zan-x86_64-pc-windows-msvc.zip",
+            "hash": "e9da25b689d7d8072626684e481075479bbd3964e3b72c7de1096f5919af2ce2",
             "extract_dir": "zan-x86_64-pc-windows-msvc",
             "bin": ["zan.exe", "lean.exe", "lake.exe", "leanc.exe", "leanmake.exe", "leanchecker.exe"]
         }
